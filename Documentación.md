@@ -7,8 +7,8 @@
 ***
 
 ## Entities
-En la siguiente imagen se muestra el diagrama de clases:
-![](https://photos-5.dropbox.com/t/2/AADUBTwtmC6qaWrJTZNwVJxRQ70Hl9TzlCxRZ96DE0gdiA/12/44453317/png/32x32/1/_/1/2/ECP-book-author.png/EMi8gyIYy7AJIAIoAg/7zDoycubuDI5Y4sGfepLYY5vsrMdn0gfppFz-6nY0yY?size=1280x960&size_mode=3)
+En la siguiente imagen se muestra el diagrama de clases:  
+![](https://github.com/jchantej/APAW-ECP2-JuanJimenez/blob/master/docs/ECP-book-author.png?raw=true)
 
 # API REST
 
@@ -16,12 +16,10 @@ En la siguiente imagen se muestra el diagrama de clases:
 >Permite crear un autor
 
 
-Entrada | Respuesta
--- | --
-Campo A0 | Campo B0
-Campo A1 | Campo B1
-
-
+Entrada | Respuesta | Respuesta Vacia
+-- | -- | --
+authorName: String | CREATED| BAD_REQUEST(400)
+Nombre del tema | (201) | {"error"="AuthorFieldInvalidException"}
 
 
 
