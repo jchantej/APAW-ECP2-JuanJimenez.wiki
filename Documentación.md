@@ -30,8 +30,7 @@ Ejemplo: POST `/authors/7`
 
 Entrada | Respuesta | Excepciones
 -- | -- | --
- -- | OK (200) {"id":3,"name":"Pablo Jimenz","languaje":"Español"} | BAD_REQUEST(400)  
-{"error"="AuthorIdNotFoundException"}   {"error":"RequestInvalidException"}
+ -- | OK (200) {"id":3,"name":"Pablo Jimenz","languaje":"Español"} | BAD_REQUEST(400)  {"error"="AuthorIdNotFoundException"}   {"error":"RequestInvalidException"}
 
 
 
