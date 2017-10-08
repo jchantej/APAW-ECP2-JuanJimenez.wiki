@@ -45,7 +45,7 @@ Entrada | Respuesta
 ## Crear un Book POST /books
 >Permite crear un libro y asociarlo a un autor
 
-Ejemplo: POST /books {1:123,Programacion}  
+Ejemplo: POST /books {1:123:Programacion}  
 
 Entrada | Respuesta | Excepciones authorId = No Existe isbnBook = Debe ser Entero
 -- | -- | --
