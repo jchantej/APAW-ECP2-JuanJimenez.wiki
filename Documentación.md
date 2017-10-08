@@ -17,10 +17,10 @@ En la siguiente imagen se muestra el diagrama de clases:
 
 Ejemplo: POST /authors {Pablo Jimenez}  
 
-Entrada | Respuesta | Respuesta Vacia
+Entrada | Respuesta | Excepciones
 -- | -- | --
 authorName: String | CREATED| BAD_REQUEST(400)
-Nombre del tema | (201) | {"error"="AuthorFieldInvalidException"}
+Nombre del author| (201) | {"error"="AuthorFieldInvalidException"} 
 
 
 ***
@@ -41,3 +41,12 @@ Entrada | Respuesta
 -- | -- 
  -- | OK (200) [{"authorName":"Pablo Jimenez","authorLanguaje":"Español"},{"authorName":"Juan Jimenez","authorLanguaje":"Español"}]
 
+***
+## Crear un Book POST /books
+>Permite crear un libro y asociarlo a un autor
+
+Ejemplo: POST /books {1:123,Programacion}  
+
+Entrada | Respuesta | Excepciones authorId = No Existe isbnBook = Debe ser Entero
+-- | -- | --
+authorId: id Author isbnBook: int isbn titleBook: String nombre del libro | CREATED (201) | BAD_REQUEST(400) {"error":"RequestInvalidException"} {"error"="AuthorIdNotFoundException"} {"error"="AuthorFieldInvalidException"} 
