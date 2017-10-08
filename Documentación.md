@@ -39,5 +39,5 @@ Ejemplo: GET`/authors`
 
 Entrada | Respuesta 
 -- | -- 
- -- | OK (200) [{"authorName":"Pablo Jimenez","authorLanguaje":"Español"},{"authorName":"Ocio","authorLanguaje":"Español"}]
+ -- | OK (200) [{"authorName":"Pablo Jimenez","authorLanguaje":"Español"},{"authorName":"Juan Jimenez","authorLanguaje":"Español"}]
 
